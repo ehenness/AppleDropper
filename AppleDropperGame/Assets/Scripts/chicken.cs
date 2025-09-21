@@ -6,8 +6,10 @@ public class chicken : MonoBehaviour {
     public float chickenSpeed;
     public GameObject eggPrefab;
 
+    private splatZone gameManager;
+
     void Start() {
-        Invoke("dropEgg", 2.5f);
+        Invoke("dropEgg", 2.25f);
     }
 
     void Update() {
@@ -27,5 +29,6 @@ public class chicken : MonoBehaviour {
         GameObject egg = Instantiate <GameObject>(eggPrefab);
         egg.transform.position = transform.position;
         Invoke("dropEgg", 1f);
+        
     }
 }
